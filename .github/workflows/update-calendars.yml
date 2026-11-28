@@ -1,0 +1,43 @@
+name: Update filtered calendars
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours (UTC)
+  workflow_dispatch:         # lets you run it manually from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - filter_ics.py
+      - .github/workflows/update-calendars.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build filtered calendars (Sydney time, 07:00-22:00 kick-offs)
+        run: |
+          python3 filter_ics.py "https://pub.fotmob.com/prod/pub/api/v2/calendar/league/47.ics" \
+            -o calendars/premier_league.ics --tz Australia/Sydney --start 07:00 --end 22:00
+          python3 filter_ics.py "https://pub.fotmob.com/prod/pub/api/v2/calendar/league/42.ics" \
+            -o calendars/champions_league.ics --tz Australia/Sydney --start 07:00 --end 22:00
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add calendars
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update filtered calendars"
+            git push
+          fi
