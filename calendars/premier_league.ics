@@ -1,0 +1,660 @@
+BEGIN:VCALENDAR
+METHOD:PUBLISH
+PRODID:-//FOTMOB//FOTMOB 1.0//EN
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+VERSION:2.0
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Premier League fixtures
+X-WR-CALNAME:Premier League
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795364\nPremier League 2026\nRound 1
+DTEND:20260822T133000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20260822T113000Z
+LOCATION:MKM Stadium\, Walton Street / Anlaby Road\, Hull\, England
+SEQUENCE:0
+SUMMARY:⚽️ Hull City - Manchester United  (2-0)
+TRANSP:TRANSPARENT
+UID:5795364@fotmob.com
+URL:https://www.fotmob.com/match/5795364
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795431\nPremier League 2026\nRound 2
+DTEND:20260829T133000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20260829T113000Z
+LOCATION:Anfield\, Anfield Road\, Liverpool\, England
+SEQUENCE:0
+SUMMARY:⚽️ Liverpool - Nottingham Forest  (2-2)
+TRANSP:TRANSPARENT
+UID:5795431@fotmob.com
+URL:https://www.fotmob.com/match/5795431
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795443\nPremier League 2026\nRound 3
+DTEND:20260905T133000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20260905T113000Z
+LOCATION:St. James' Park\, St. James' Street\, Newcastle upon Tyne\, England
+SEQUENCE:0
+SUMMARY:⚽️ Newcastle United - AFC Bournemouth  (2-2)
+TRANSP:TRANSPARENT
+UID:5795443@fotmob.com
+URL:https://www.fotmob.com/match/5795443
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795464\nPremier League 2026\nRound 5
+DTEND:20260919T133000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20260919T113000Z
+LOCATION:Tottenham Hotspur Stadium\, Bill Nicholson Way\, 748 High Road\, London\, England
+SEQUENCE:0
+SUMMARY:⚽️ Tottenham Hotspur - Aston Villa  (2-3)
+TRANSP:TRANSPARENT
+UID:5795464@fotmob.com
+URL:https://www.fotmob.com/match/5795464
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795496\nPremier League 2026\nRound 9
+DTEND:20261031T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261031T200000Z
+LOCATION:Villa Park\, Trinity Road\, Birmingham\, England
+SEQUENCE:0
+SUMMARY:⚽️ Aston Villa - Fulham  (1-1)
+TRANSP:TRANSPARENT
+UID:5795496@fotmob.com
+URL:https://www.fotmob.com/match/5795496
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795503\nPremier League 2026\nRound 9
+DTEND:20261102T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261102T200000Z
+LOCATION:St. James' Park\, St. James' Street\, Newcastle upon Tyne\, England
+SEQUENCE:0
+SUMMARY:⚽️ Newcastle United - Everton  (0-1)
+TRANSP:TRANSPARENT
+UID:5795503@fotmob.com
+URL:https://www.fotmob.com/match/5795503
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795508\nPremier League 2026\nRound 10
+DTEND:20261106T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261106T200000Z
+LOCATION:Hill Dickinson Stadium\, 35 Regent Road\, Bramley-Moore Dock\, Vauxhall\, Liverpool\, Merseyside\, England
+SEQUENCE:0
+SUMMARY:⚽️ Everton - Coventry City  (3-1)
+TRANSP:TRANSPARENT
+UID:5795508@fotmob.com
+URL:https://www.fotmob.com/match/5795508
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795517\nPremier League 2026\nRound 11
+DTEND:20261123T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261123T200000Z
+LOCATION:Gtech Community Stadium\, 166 Lionel Rd N\, Brentford\, Brentford\, Middlesex\, England
+SEQUENCE:0
+SUMMARY:⚽️ Brentford - Everton  (4-0)
+TRANSP:TRANSPARENT
+UID:5795517@fotmob.com
+URL:https://www.fotmob.com/match/5795517
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795533\nPremier League 2026\nRound 12
+DTEND:20261127T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261127T200000Z
+LOCATION:The City Ground\, Pavilion Road\, Nottingham\, Nottinghamshire\, England
+SEQUENCE:0
+SUMMARY:⚽️ Nottingham Forest - Chelsea  (3-2)
+TRANSP:TRANSPARENT
+UID:5795533@fotmob.com
+URL:https://www.fotmob.com/match/5795533
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795539\nPremier League 2026\nRound 13
+DTEND:20261201T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261201T200000Z
+LOCATION:Coventry Building Society Arena\, Phoenix Way\, Rowleys Green\, Coventry\, West Midlands\, England
+SEQUENCE:0
+SUMMARY:⚽️ Coventry City - Ipswich Town
+TRANSP:TRANSPARENT
+UID:5795539@fotmob.com
+URL:https://www.fotmob.com/match/5795539
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795535\nPremier League 2026\nRound 13
+DTEND:20261202T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261202T201500Z
+LOCATION:Vitality Stadium\, Dean Court\, Kings Park\, Bournemouth\, Dorset\, England
+SEQUENCE:0
+SUMMARY:⚽️ AFC Bournemouth - Brighton & Hove Albion
+TRANSP:TRANSPARENT
+UID:5795535@fotmob.com
+URL:https://www.fotmob.com/match/5795535
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795536\nPremier League 2026\nRound 13
+DTEND:20261202T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261202T201500Z
+LOCATION:Villa Park\, Trinity Road\, Birmingham\, England
+SEQUENCE:0
+SUMMARY:⚽️ Aston Villa - Everton
+TRANSP:TRANSPARENT
+UID:5795536@fotmob.com
+URL:https://www.fotmob.com/match/5795536
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795537\nPremier League 2026\nRound 13
+DTEND:20261202T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261202T201500Z
+LOCATION:Gtech Community Stadium\, 166 Lionel Rd N\, Brentford\, Brentford\, Middlesex\, England
+SEQUENCE:0
+SUMMARY:⚽️ Brentford - Arsenal
+TRANSP:TRANSPARENT
+UID:5795537@fotmob.com
+URL:https://www.fotmob.com/match/5795537
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795543\nPremier League 2026\nRound 13
+DTEND:20261202T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261202T201500Z
+LOCATION:St. James' Park\, St. James' Street\, Newcastle upon Tyne\, England
+SEQUENCE:0
+SUMMARY:⚽️ Newcastle United - Manchester United
+TRANSP:TRANSPARENT
+UID:5795543@fotmob.com
+URL:https://www.fotmob.com/match/5795543
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795544\nPremier League 2026\nRound 13
+DTEND:20261203T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261203T200000Z
+LOCATION:Tottenham Hotspur Stadium\, Bill Nicholson Way\, 748 High Road\, London\, England
+SEQUENCE:0
+SUMMARY:⚽️ Tottenham Hotspur - Fulham
+TRANSP:TRANSPARENT
+UID:5795544@fotmob.com
+URL:https://www.fotmob.com/match/5795544
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795547\nPremier League 2026\nRound 14
+DTEND:20261205T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261205T200000Z
+LOCATION:Gtech Community Stadium\, 166 Lionel Rd N\, Brentford\, Brentford\, Middlesex\, England
+SEQUENCE:0
+SUMMARY:⚽️ Brentford - Manchester City
+TRANSP:TRANSPARENT
+UID:5795547@fotmob.com
+URL:https://www.fotmob.com/match/5795547
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795560\nPremier League 2026\nRound 15
+DTEND:20261214T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261214T200000Z
+LOCATION:MKM Stadium\, Walton Street / Anlaby Road\, Hull\, England
+SEQUENCE:0
+SUMMARY:⚽️ Hull City - Tottenham Hotspur
+TRANSP:TRANSPARENT
+UID:5795560@fotmob.com
+URL:https://www.fotmob.com/match/5795560
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795569\nPremier League 2026\nRound 16
+DTEND:20261221T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261221T200000Z
+LOCATION:Stamford Bridge\, Fulham Road\, London\, England
+SEQUENCE:0
+SUMMARY:⚽️ Chelsea - Aston Villa
+TRANSP:TRANSPARENT
+UID:5795569@fotmob.com
+URL:https://www.fotmob.com/match/5795569
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795583\nPremier League 2026\nRound 17
+DTEND:20261226T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261226T200000Z
+LOCATION:St. James' Park\, St. James' Street\, Newcastle upon Tyne\, England
+SEQUENCE:0
+SUMMARY:⚽️ Newcastle United - Manchester City
+TRANSP:TRANSPARENT
+UID:5795583@fotmob.com
+URL:https://www.fotmob.com/match/5795583
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795588\nPremier League 2026\nRound 18
+DTEND:20261229T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261229T201500Z
+LOCATION:Hill Dickinson Stadium\, 35 Regent Road\, Bramley-Moore Dock\, Vauxhall\, Liverpool\, Merseyside\, England
+SEQUENCE:0
+SUMMARY:⚽️ Everton - Manchester City
+TRANSP:TRANSPARENT
+UID:5795588@fotmob.com
+URL:https://www.fotmob.com/match/5795588
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795585\nPremier League 2026\nRound 18
+DTEND:20261230T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261230T201500Z
+LOCATION:Villa Park\, Trinity Road\, Birmingham\, England
+SEQUENCE:0
+SUMMARY:⚽️ Aston Villa - Liverpool
+TRANSP:TRANSPARENT
+UID:5795585@fotmob.com
+URL:https://www.fotmob.com/match/5795585
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795591\nPremier League 2026\nRound 18
+DTEND:20261230T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20261230T201500Z
+LOCATION:Portman Road\, Portman Road\, Ipswich\, Suffolk\, England
+SEQUENCE:0
+SUMMARY:⚽️ Ipswich Town - Chelsea
+TRANSP:TRANSPARENT
+UID:5795591@fotmob.com
+URL:https://www.fotmob.com/match/5795591
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795600\nPremier League 2026\nRound 19
+DTEND:20270101T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270101T200000Z
+LOCATION:Elland Road\, Elland Road\, Leeds\, West Yorkshire\, England
+SEQUENCE:0
+SUMMARY:⚽️ Leeds United - Everton
+TRANSP:TRANSPARENT
+UID:5795600@fotmob.com
+URL:https://www.fotmob.com/match/5795600
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795614\nPremier League 2026\nRound 20
+DTEND:20270105T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270105T201500Z
+LOCATION:Stadium of Light\, Millenium Way\, Sunderland\, England
+SEQUENCE:0
+SUMMARY:⚽️ Sunderland - Liverpool
+TRANSP:TRANSPARENT
+UID:5795614@fotmob.com
+URL:https://www.fotmob.com/match/5795614
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795611\nPremier League 2026\nRound 20
+DTEND:20270106T221500Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270106T201500Z
+LOCATION:Elland Road\, Elland Road\, Leeds\, West Yorkshire\, England
+SEQUENCE:0
+SUMMARY:⚽️ Leeds United - Manchester City
+TRANSP:TRANSPARENT
+UID:5795611@fotmob.com
+URL:https://www.fotmob.com/match/5795611
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795612\nPremier League 2026\nRound 20
+DTEND:20270107T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270107T200000Z
+LOCATION:Old Trafford\, Sir Matt Busby Way\, Manchester\, England
+SEQUENCE:0
+SUMMARY:⚽️ Manchester United - Newcastle United
+TRANSP:TRANSPARENT
+UID:5795612@fotmob.com
+URL:https://www.fotmob.com/match/5795612
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795617\nPremier League 2026\nRound 21
+DTEND:20270118T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270118T200000Z
+LOCATION:Gtech Community Stadium\, 166 Lionel Rd N\, Brentford\, Brentford\, Middlesex\, England
+SEQUENCE:0
+SUMMARY:⚽️ Brentford - Brighton & Hove Albion
+TRANSP:TRANSPARENT
+UID:5795617@fotmob.com
+URL:https://www.fotmob.com/match/5795617
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795626\nPremier League 2026\nRound 22
+DTEND:20270123T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270123T200000Z
+LOCATION:American Express Stadium\, Village Way\, Falmer\, East Sussex\, England
+SEQUENCE:0
+SUMMARY:⚽️ Brighton & Hove Albion - Manchester City
+TRANSP:TRANSPARENT
+UID:5795626@fotmob.com
+URL:https://www.fotmob.com/match/5795626
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795631\nPremier League 2026\nRound 22
+DTEND:20270125T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270125T200000Z
+LOCATION:Elland Road\, Elland Road\, Leeds\, West Yorkshire\, England
+SEQUENCE:0
+SUMMARY:⚽️ Leeds United - Chelsea
+TRANSP:TRANSPARENT
+UID:5795631@fotmob.com
+URL:https://www.fotmob.com/match/5795631
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795637\nPremier League 2026\nRound 23
+DTEND:20270201T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270201T200000Z
+LOCATION:Gtech Community Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Brentford - Manchester United
+TRANSP:TRANSPARENT
+UID:5795637@fotmob.com
+URL:https://www.fotmob.com/match/5795637
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795655\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Villa Park
+SEQUENCE:0
+SUMMARY:⚽️ Aston Villa - AFC Bournemouth
+TRANSP:TRANSPARENT
+UID:5795655@fotmob.com
+URL:https://www.fotmob.com/match/5795655
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795656\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Coventry Building Society Arena
+SEQUENCE:0
+SUMMARY:⚽️ Coventry City - Liverpool
+TRANSP:TRANSPARENT
+UID:5795656@fotmob.com
+URL:https://www.fotmob.com/match/5795656
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795657\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Selhurst Park
+SEQUENCE:0
+SUMMARY:⚽️ Crystal Palace - Brentford
+TRANSP:TRANSPARENT
+UID:5795657@fotmob.com
+URL:https://www.fotmob.com/match/5795657
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795658\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Hill Dickinson Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Everton - Leeds United
+TRANSP:TRANSPARENT
+UID:5795658@fotmob.com
+URL:https://www.fotmob.com/match/5795658
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795659\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Craven Cottage
+SEQUENCE:0
+SUMMARY:⚽️ Fulham - Nottingham Forest
+TRANSP:TRANSPARENT
+UID:5795659@fotmob.com
+URL:https://www.fotmob.com/match/5795659
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795660\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:The MKM Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Hull City - Sunderland
+TRANSP:TRANSPARENT
+UID:5795660@fotmob.com
+URL:https://www.fotmob.com/match/5795660
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795661\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Portman Road
+SEQUENCE:0
+SUMMARY:⚽️ Ipswich Town - Arsenal
+TRANSP:TRANSPARENT
+UID:5795661@fotmob.com
+URL:https://www.fotmob.com/match/5795661
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795662\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Old Trafford
+SEQUENCE:0
+SUMMARY:⚽️ Manchester United - Brighton & Hove Albion
+TRANSP:TRANSPARENT
+UID:5795662@fotmob.com
+URL:https://www.fotmob.com/match/5795662
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795663\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:St James' Park
+SEQUENCE:0
+SUMMARY:⚽️ Newcastle United - Chelsea
+TRANSP:TRANSPARENT
+UID:5795663@fotmob.com
+URL:https://www.fotmob.com/match/5795663
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795664\nPremier League 2026\nRound 25
+DTEND:20270210T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270210T200000Z
+LOCATION:Tottenham Hotspur Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Tottenham Hotspur - Manchester City
+TRANSP:TRANSPARENT
+UID:5795664@fotmob.com
+URL:https://www.fotmob.com/match/5795664
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795685\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Vitality Stadium
+SEQUENCE:0
+SUMMARY:⚽️ AFC Bournemouth - Tottenham Hotspur
+TRANSP:TRANSPARENT
+UID:5795685@fotmob.com
+URL:https://www.fotmob.com/match/5795685
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795686\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Emirates Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Arsenal - Crystal Palace
+TRANSP:TRANSPARENT
+UID:5795686@fotmob.com
+URL:https://www.fotmob.com/match/5795686
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795687\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Gtech Community Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Brentford - Ipswich Town
+TRANSP:TRANSPARENT
+UID:5795687@fotmob.com
+URL:https://www.fotmob.com/match/5795687
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795688\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:The American Express Community Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Brighton & Hove Albion - Fulham
+TRANSP:TRANSPARENT
+UID:5795688@fotmob.com
+URL:https://www.fotmob.com/match/5795688
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795689\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Stamford Bridge
+SEQUENCE:0
+SUMMARY:⚽️ Chelsea - Coventry City
+TRANSP:TRANSPARENT
+UID:5795689@fotmob.com
+URL:https://www.fotmob.com/match/5795689
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795690\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Elland Road
+SEQUENCE:0
+SUMMARY:⚽️ Leeds United - Hull City
+TRANSP:TRANSPARENT
+UID:5795690@fotmob.com
+URL:https://www.fotmob.com/match/5795690
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795691\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Anfield
+SEQUENCE:0
+SUMMARY:⚽️ Liverpool - Aston Villa
+TRANSP:TRANSPARENT
+UID:5795691@fotmob.com
+URL:https://www.fotmob.com/match/5795691
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795692\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Etihad Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Manchester City - Everton
+TRANSP:TRANSPARENT
+UID:5795692@fotmob.com
+URL:https://www.fotmob.com/match/5795692
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795693\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:City Ground\, Nottingham
+SEQUENCE:0
+SUMMARY:⚽️ Nottingham Forest - Newcastle United
+TRANSP:TRANSPARENT
+UID:5795693@fotmob.com
+URL:https://www.fotmob.com/match/5795693
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/5795694\nPremier League 2026\nRound 28
+DTEND:20270303T220000Z
+DTSTAMP:20261128T200124Z
+DTSTART:20270303T200000Z
+LOCATION:Stadium of Light
+SEQUENCE:0
+SUMMARY:⚽️ Sunderland - Manchester United
+TRANSP:TRANSPARENT
+UID:5795694@fotmob.com
+URL:https://www.fotmob.com/match/5795694
+END:VEVENT
+END:VCALENDAR

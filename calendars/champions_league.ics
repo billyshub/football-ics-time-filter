@@ -1,0 +1,972 @@
+BEGIN:VCALENDAR
+METHOD:PUBLISH
+PRODID:-//FOTMOB//FOTMOB 1.0//EN
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+VERSION:2.0
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Champions League fixtures
+X-WR-CALNAME:Champions League
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106266\nChampions League 2026\nRound 4
+DTEND:20261103T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261103T200000Z
+LOCATION:Riyadh Air Metropolitano\, Avenida de Luis Aragonés\, 4\, San Blas-Canillejas\, Madrid\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Atlético Madrid - Bayern München  (0-2)
+TRANSP:TRANSPARENT
+UID:6106266@fotmob.com
+URL:https://www.fotmob.com/match/6106266
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106263\nChampions League 2026\nRound 4
+DTEND:20261103T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261103T200000Z
+LOCATION:Spotify Camp Nou\, Carrer d'Arístides Maillol\, Barcelona\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Barcelona - Aston Villa  (3-0)
+TRANSP:TRANSPARENT
+UID:6106263@fotmob.com
+URL:https://www.fotmob.com/match/6106263
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106316\nChampions League 2026\nRound 4
+DTEND:20261103T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261103T200000Z
+LOCATION:Aspmyra Stadion\, Håloglandsgata 30\, Bodø\, Norway
+SEQUENCE:0
+SUMMARY:⚽️ Bodø/Glimt - Lille  (0-0)
+TRANSP:TRANSPARENT
+UID:6106316@fotmob.com
+URL:https://www.fotmob.com/match/6106316
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106306\nChampions League 2026\nRound 4
+DTEND:20261103T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261103T200000Z
+LOCATION:Stadion Feijenoord\, Van Zandvlietplein 1\, Rotterdam\, Netherlands
+SEQUENCE:0
+SUMMARY:⚽️ Feyenoord - Inter  (0-3)
+TRANSP:TRANSPARENT
+UID:6106306@fotmob.com
+URL:https://www.fotmob.com/match/6106306
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106408\nChampions League 2026\nRound 4
+DTEND:20261103T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261103T200000Z
+LOCATION:Raiffeisen Arena\, Ziegeleistraße 76\, Froschberg\, Linz\, Austria
+SEQUENCE:0
+SUMMARY:⚽️ LASK - Slovan Bratislava  (4-0)
+TRANSP:TRANSPARENT
+UID:6106408@fotmob.com
+URL:https://www.fotmob.com/match/6106408
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106291\nChampions League 2026\nRound 4
+DTEND:20261103T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261103T200000Z
+LOCATION:Old Trafford\, Sir Matt Busby Way\, Manchester\, England
+SEQUENCE:0
+SUMMARY:⚽️ Manchester United - Roma  (3-2)
+TRANSP:TRANSPARENT
+UID:6106291@fotmob.com
+URL:https://www.fotmob.com/match/6106291
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106326\nChampions League 2026\nRound 4
+DTEND:20261103T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261103T200000Z
+LOCATION:Estadio de la Cerámica\, Plaza Labrador\, Villarreal\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Villarreal - Paris Saint-Germain  (0-6)
+TRANSP:TRANSPARENT
+UID:6106326@fotmob.com
+URL:https://www.fotmob.com/match/6106326
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106271\nChampions League 2026\nRound 4
+DTEND:20261104T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261104T200000Z
+LOCATION:SIGNAL IDUNA PARK\, Strobelalle 50\, Dortmund\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ Borussia Dortmund - Real Betis  (2-1)
+TRANSP:TRANSPARENT
+UID:6106271@fotmob.com
+URL:https://www.fotmob.com/match/6106271
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106288\nChampions League 2026\nRound 4
+DTEND:20261104T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261104T200000Z
+LOCATION:Estádio Do Dragão\, Via Futebol Clube do Porto\, Porto\, Portugal
+SEQUENCE:0
+SUMMARY:⚽️ FC Porto - Napoli  (4-1)
+TRANSP:TRANSPARENT
+UID:6106288@fotmob.com
+URL:https://www.fotmob.com/match/6106288
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106416\nChampions League 2026\nRound 4
+DTEND:20261104T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261104T200000Z
+LOCATION:Stade Bollaert-Delelis\, Av. Alfred Maes\, Lens\, France
+SEQUENCE:0
+SUMMARY:⚽️ Lens - Como  (1-9)
+TRANSP:TRANSPARENT
+UID:6106416@fotmob.com
+URL:https://www.fotmob.com/match/6106416
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106303\nChampions League 2026\nRound 4
+DTEND:20261104T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261104T200000Z
+LOCATION:Philips Stadion\, Frederiklaan 10\, Eindhoven\, Netherlands
+SEQUENCE:0
+SUMMARY:⚽️ PSV Eindhoven - Club Brugge  (1-2)
+TRANSP:TRANSPARENT
+UID:6106303@fotmob.com
+URL:https://www.fotmob.com/match/6106303
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106322\nChampions League 2026\nRound 4
+DTEND:20261104T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261104T200000Z
+LOCATION:Red Bull Arena\, Am Sportforum 3\, Leipzig\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ RB Leipzig - Manchester City  (2-3)
+TRANSP:TRANSPARENT
+UID:6106322@fotmob.com
+URL:https://www.fotmob.com/match/6106322
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106389\nChampions League 2026\nRound 4
+DTEND:20261104T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261104T200000Z
+LOCATION:Fortuna Arena\, Vladivostocká 1460/10\, Vršovice\, Praha\, Czechia
+SEQUENCE:0
+SUMMARY:⚽️ Slavia Prague - Arsenal  (1-2)
+TRANSP:TRANSPARENT
+UID:6106389@fotmob.com
+URL:https://www.fotmob.com/match/6106389
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106420\nChampions League 2026\nRound 4
+DTEND:20261104T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261104T200000Z
+LOCATION:Lyse Arena\, Gamle Jåttåvågen 3\, Jåttåvågen\, Stavanger\, Norway
+SEQUENCE:0
+SUMMARY:⚽️ Viking - Sabah FK  (4-1)
+TRANSP:TRANSPARENT
+UID:6106420@fotmob.com
+URL:https://www.fotmob.com/match/6106420
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106259\nChampions League 2026\nRound 5
+DTEND:20261124T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261124T200000Z
+LOCATION:Emirates Stadium\, Hornsey Road\, London\, England
+SEQUENCE:0
+SUMMARY:⚽️ Arsenal - Borussia Dortmund  (1-1)
+TRANSP:TRANSPARENT
+UID:6106259@fotmob.com
+URL:https://www.fotmob.com/match/6106259
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106412\nChampions League 2026\nRound 5
+DTEND:20261124T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261124T200000Z
+LOCATION:Stadio Giuseppe Sinigaglia\, Via Giuseppe Sinigaglia\, 3\, Como\, Italy
+SEQUENCE:0
+SUMMARY:⚽️ Como - AEK Athens  (1-0)
+TRANSP:TRANSPARENT
+UID:6106412@fotmob.com
+URL:https://www.fotmob.com/match/6106412
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106307\nChampions League 2026\nRound 5
+DTEND:20261124T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261124T200000Z
+LOCATION:Stadion Feijenoord\, Van Zandvlietplein 1\, Rotterdam\, Netherlands
+SEQUENCE:0
+SUMMARY:⚽️ Feyenoord - FC Porto  (0-1)
+TRANSP:TRANSPARENT
+UID:6106307@fotmob.com
+URL:https://www.fotmob.com/match/6106307
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106256\nChampions League 2026\nRound 5
+DTEND:20261124T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261124T200000Z
+LOCATION:Etihad Stadium\, Rowsley Street\, Manchester\, England
+SEQUENCE:0
+SUMMARY:⚽️ Manchester City - Napoli  (2-2)
+TRANSP:TRANSPARENT
+UID:6106256@fotmob.com
+URL:https://www.fotmob.com/match/6106256
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106325\nChampions League 2026\nRound 5
+DTEND:20261124T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261124T200000Z
+LOCATION:Red Bull Arena\, Am Sportforum 3\, Leipzig\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ RB Leipzig - Lens  (3-1)
+TRANSP:TRANSPARENT
+UID:6106325@fotmob.com
+URL:https://www.fotmob.com/match/6106325
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106243\nChampions League 2026\nRound 5
+DTEND:20261124T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261124T200000Z
+LOCATION:Estadio Bernabéu\, Avenida de Concha Espina 1\, Chamartín\, Madrid\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Real Madrid - PSV Eindhoven  (5-1)
+TRANSP:TRANSPARENT
+UID:6106243@fotmob.com
+URL:https://www.fotmob.com/match/6106243
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106394\nChampions League 2026\nRound 5
+DTEND:20261124T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261124T200000Z
+LOCATION:Štadión Tehelné pole\, Viktora Tegelhoffa 3\, Nové Mesto\, Bratislava\, Slovakia
+SEQUENCE:0
+SUMMARY:⚽️ Slovan Bratislava - Real Betis  (0-2)
+TRANSP:TRANSPARENT
+UID:6106394@fotmob.com
+URL:https://www.fotmob.com/match/6106394
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106269\nChampions League 2026\nRound 5
+DTEND:20261125T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261125T200000Z
+LOCATION:Riyadh Air Metropolitano\, Avenida de Luis Aragonés\, 4\, San Blas-Canillejas\, Madrid\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Atlético Madrid - Viking  (2-0)
+TRANSP:TRANSPARENT
+UID:6106269@fotmob.com
+URL:https://www.fotmob.com/match/6106269
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106294\nChampions League 2026\nRound 5
+DTEND:20261125T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261125T200000Z
+LOCATION:Jan Breydelstadion\, Olympialaan 74\, Brugge\, Belgium
+SEQUENCE:0
+SUMMARY:⚽️ Club Brugge - Liverpool  (0-3)
+TRANSP:TRANSPARENT
+UID:6106294@fotmob.com
+URL:https://www.fotmob.com/match/6106294
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106253\nChampions League 2026\nRound 5
+DTEND:20261125T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261125T200000Z
+LOCATION:Stadio Giuseppe Meazza\, Via Piccolomini 5\, Milano\, Italy
+SEQUENCE:0
+SUMMARY:⚽️ Inter - VfB Stuttgart  (2-0)
+TRANSP:TRANSPARENT
+UID:6106253@fotmob.com
+URL:https://www.fotmob.com/match/6106253
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106310\nChampions League 2026\nRound 5
+DTEND:20261125T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261125T200000Z
+LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, 261\, Boulevard de Tournai\, l'Hôtel de Ville\, Villeneuve d'Ascq\, France
+SEQUENCE:0
+SUMMARY:⚽️ Lille - Bayern München  (2-1)
+TRANSP:TRANSPARENT
+UID:6106310@fotmob.com
+URL:https://www.fotmob.com/match/6106310
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106235\nChampions League 2026\nRound 5
+DTEND:20261125T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261125T200000Z
+LOCATION:Parc des Princes\, 24\, rue du Commandant Guilbaud\, Paris\, France
+SEQUENCE:0
+SUMMARY:⚽️ Paris Saint-Germain - Roma  (2-2)
+TRANSP:TRANSPARENT
+UID:6106235@fotmob.com
+URL:https://www.fotmob.com/match/6106235
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106336\nChampions League 2026\nRound 5
+DTEND:20261125T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261125T200000Z
+LOCATION:Stamford Bridge\, Fulham Road\, London\, England
+SEQUENCE:0
+SUMMARY:⚽️ Shakhtar Donetsk - Fenerbahçe  (0-1)
+TRANSP:TRANSPARENT
+UID:6106336@fotmob.com
+URL:https://www.fotmob.com/match/6106336
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106279\nChampions League 2026\nRound 5
+DTEND:20261125T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261125T200000Z
+LOCATION:Estádio José Alvalade\, Rua Professor Fernando da Fonseca\, Lisboa\, Portugal
+SEQUENCE:0
+SUMMARY:⚽️ Sporting CP - Manchester United  (2-2)
+TRANSP:TRANSPARENT
+UID:6106279@fotmob.com
+URL:https://www.fotmob.com/match/6106279
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106403\nChampions League 2026\nRound 6
+DTEND:20261208T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261208T200000Z
+LOCATION:ALLWYN Arena\, Fokon 11\, Nea Filadelfia\, Athína (Athens)\, Greece
+SEQUENCE:0
+SUMMARY:⚽️ AEK Athens - Galatasaray
+TRANSP:TRANSPARENT
+UID:6106403@fotmob.com
+URL:https://www.fotmob.com/match/6106403
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106282\nChampions League 2026\nRound 6
+DTEND:20261208T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261208T200000Z
+LOCATION:Villa Park\, Trinity Road\, Birmingham\, England
+SEQUENCE:0
+SUMMARY:⚽️ Aston Villa - Paris Saint-Germain
+TRANSP:TRANSPARENT
+UID:6106282@fotmob.com
+URL:https://www.fotmob.com/match/6106282
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106262\nChampions League 2026\nRound 6
+DTEND:20261208T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261208T200000Z
+LOCATION:Spotify Camp Nou\, Carrer d'Arístides Maillol\, Barcelona\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Barcelona - Manchester City
+TRANSP:TRANSPARENT
+UID:6106262@fotmob.com
+URL:https://www.fotmob.com/match/6106262
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106241\nChampions League 2026\nRound 6
+DTEND:20261208T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261208T200000Z
+LOCATION:Allianz Arena\, Werner-Heisenberg-Allee 25\, München\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ Bayern München - Slavia Prague
+TRANSP:TRANSPARENT
+UID:6106241@fotmob.com
+URL:https://www.fotmob.com/match/6106241
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106292\nChampions League 2026\nRound 6
+DTEND:20261208T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261208T200000Z
+LOCATION:Old Trafford\, Sir Matt Busby Way\, Manchester\, England
+SEQUENCE:0
+SUMMARY:⚽️ Manchester United - RB Leipzig
+TRANSP:TRANSPARENT
+UID:6106292@fotmob.com
+URL:https://www.fotmob.com/match/6106292
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106319\nChampions League 2026\nRound 6
+DTEND:20261208T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261208T200000Z
+LOCATION:Stadio Diego Armando Maradona\, Pizzale Vincenzo Tecchio\, Napoli\, Italy
+SEQUENCE:0
+SUMMARY:⚽️ Napoli - Club Brugge
+TRANSP:TRANSPARENT
+UID:6106319@fotmob.com
+URL:https://www.fotmob.com/match/6106319
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106275\nChampions League 2026\nRound 6
+DTEND:20261208T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261208T200000Z
+LOCATION:Stadio Olimpico\, Viale dei Gladiatori\, 2 / Via del Foro Italico\, Roma\, Italy
+SEQUENCE:0
+SUMMARY:⚽️ Roma - Sporting CP
+TRANSP:TRANSPARENT
+UID:6106275@fotmob.com
+URL:https://www.fotmob.com/match/6106275
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106258\nChampions League 2026\nRound 6
+DTEND:20261209T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261209T200000Z
+LOCATION:Emirates Stadium\, Hornsey Road\, London\, England
+SEQUENCE:0
+SUMMARY:⚽️ Arsenal - Real Madrid
+TRANSP:TRANSPARENT
+UID:6106258@fotmob.com
+URL:https://www.fotmob.com/match/6106258
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106270\nChampions League 2026\nRound 6
+DTEND:20261209T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261209T200000Z
+LOCATION:SIGNAL IDUNA PARK\, Strobelalle 50\, Dortmund\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ Borussia Dortmund - Inter
+TRANSP:TRANSPARENT
+UID:6106270@fotmob.com
+URL:https://www.fotmob.com/match/6106270
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106407\nChampions League 2026\nRound 6
+DTEND:20261209T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261209T200000Z
+LOCATION:Raiffeisen Arena\, Ziegeleistraße 76\, Froschberg\, Linz\, Austria
+SEQUENCE:0
+SUMMARY:⚽️ LASK - Fenerbahçe
+TRANSP:TRANSPARENT
+UID:6106407@fotmob.com
+URL:https://www.fotmob.com/match/6106407
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106415\nChampions League 2026\nRound 6
+DTEND:20261209T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261209T200000Z
+LOCATION:Stade Bollaert-Delelis\, Av. Alfred Maes\, Lens\, France
+SEQUENCE:0
+SUMMARY:⚽️ Lens - Bodø/Glimt
+TRANSP:TRANSPARENT
+UID:6106415@fotmob.com
+URL:https://www.fotmob.com/match/6106415
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106247\nChampions League 2026\nRound 6
+DTEND:20261209T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261209T200000Z
+LOCATION:Anfield\, Anfield Road\, Liverpool\, England
+SEQUENCE:0
+SUMMARY:⚽️ Liverpool - FC Porto
+TRANSP:TRANSPARENT
+UID:6106247@fotmob.com
+URL:https://www.fotmob.com/match/6106247
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106302\nChampions League 2026\nRound 6
+DTEND:20261209T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261209T200000Z
+LOCATION:Philips Stadion\, Frederiklaan 10\, Eindhoven\, Netherlands
+SEQUENCE:0
+SUMMARY:⚽️ PSV Eindhoven - Atlético Madrid
+TRANSP:TRANSPARENT
+UID:6106302@fotmob.com
+URL:https://www.fotmob.com/match/6106302
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106399\nChampions League 2026\nRound 6
+DTEND:20261209T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20261209T200000Z
+LOCATION:MHPArena\, Mercedesstrasse 87\, Bad Cannstatt\, Stuttgart\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ VfB Stuttgart - Lille
+TRANSP:TRANSPARENT
+UID:6106399@fotmob.com
+URL:https://www.fotmob.com/match/6106399
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106402\nChampions League 2026\nRound 7
+DTEND:20270119T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270119T200000Z
+LOCATION:ALLWYN Arena\, Fokon 11\, Nea Filadelfia\, Athína (Athens)\, Greece
+SEQUENCE:0
+SUMMARY:⚽️ AEK Athens - Roma
+TRANSP:TRANSPARENT
+UID:6106402@fotmob.com
+URL:https://www.fotmob.com/match/6106402
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106283\nChampions League 2026\nRound 7
+DTEND:20270119T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270119T200000Z
+LOCATION:Villa Park\, Trinity Road\, Birmingham\, England
+SEQUENCE:0
+SUMMARY:⚽️ Aston Villa - Borussia Dortmund
+TRANSP:TRANSPARENT
+UID:6106283@fotmob.com
+URL:https://www.fotmob.com/match/6106283
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106289\nChampions League 2026\nRound 7
+DTEND:20270119T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270119T200000Z
+LOCATION:Estádio Do Dragão\, Via Futebol Clube do Porto\, Porto\, Portugal
+SEQUENCE:0
+SUMMARY:⚽️ FC Porto - Slavia Prague
+TRANSP:TRANSPARENT
+UID:6106289@fotmob.com
+URL:https://www.fotmob.com/match/6106289
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106250\nChampions League 2026\nRound 7
+DTEND:20270119T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270119T200000Z
+LOCATION:Stadio Giuseppe Meazza\, Via Piccolomini 5\, Milano\, Italy
+SEQUENCE:0
+SUMMARY:⚽️ Inter - Liverpool
+TRANSP:TRANSPARENT
+UID:6106250@fotmob.com
+URL:https://www.fotmob.com/match/6106250
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106313\nChampions League 2026\nRound 7
+DTEND:20270119T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270119T200000Z
+LOCATION:Decathlon Arena - Stade Pierre-Mauroy\, 261\, Boulevard de Tournai\, l'Hôtel de Ville\, Villeneuve d'Ascq\, France
+SEQUENCE:0
+SUMMARY:⚽️ Lille - Slovan Bratislava
+TRANSP:TRANSPARENT
+UID:6106313@fotmob.com
+URL:https://www.fotmob.com/match/6106313
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106245\nChampions League 2026\nRound 7
+DTEND:20270119T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270119T200000Z
+LOCATION:Estadio Bernabéu\, Avenida de Concha Espina 1\, Chamartín\, Madrid\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Real Madrid - LASK
+TRANSP:TRANSPARENT
+UID:6106245@fotmob.com
+URL:https://www.fotmob.com/match/6106245
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106398\nChampions League 2026\nRound 7
+DTEND:20270119T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270119T200000Z
+LOCATION:MHPArena\, Mercedesstrasse 87\, Bad Cannstatt\, Stuttgart\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ VfB Stuttgart - Club Brugge
+TRANSP:TRANSPARENT
+UID:6106398@fotmob.com
+URL:https://www.fotmob.com/match/6106398
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106409\nChampions League 2026\nRound 7
+DTEND:20270120T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270120T200000Z
+LOCATION:Stadio Giuseppe Sinigaglia\, Via Giuseppe Sinigaglia\, 3\, Como\, Italy
+SEQUENCE:0
+SUMMARY:⚽️ Como - Paris Saint-Germain
+TRANSP:TRANSPARENT
+UID:6106409@fotmob.com
+URL:https://www.fotmob.com/match/6106409
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106413\nChampions League 2026\nRound 7
+DTEND:20270120T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270120T200000Z
+LOCATION:Stade Bollaert-Delelis\, Av. Alfred Maes\, Lens\, France
+SEQUENCE:0
+SUMMARY:⚽️ Lens - Manchester City
+TRANSP:TRANSPARENT
+UID:6106413@fotmob.com
+URL:https://www.fotmob.com/match/6106413
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106290\nChampions League 2026\nRound 7
+DTEND:20270120T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270120T200000Z
+LOCATION:Old Trafford\, Sir Matt Busby Way\, Manchester\, England
+SEQUENCE:0
+SUMMARY:⚽️ Manchester United - Bayern München
+TRANSP:TRANSPARENT
+UID:6106290@fotmob.com
+URL:https://www.fotmob.com/match/6106290
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106324\nChampions League 2026\nRound 7
+DTEND:20270120T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270120T200000Z
+LOCATION:Red Bull Arena\, Am Sportforum 3\, Leipzig\, Germany
+SEQUENCE:0
+SUMMARY:⚽️ RB Leipzig - Shakhtar Donetsk
+TRANSP:TRANSPARENT
+UID:6106324@fotmob.com
+URL:https://www.fotmob.com/match/6106324
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106298\nChampions League 2026\nRound 7
+DTEND:20270120T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270120T200000Z
+LOCATION:Estadio La Cartuja de Sevilla\, Edificio Suroeste\, Puerta E\, Sevilla\, Spain
+SEQUENCE:0
+SUMMARY:⚽️ Real Betis - Arsenal
+TRANSP:TRANSPARENT
+UID:6106298@fotmob.com
+URL:https://www.fotmob.com/match/6106298
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106278\nChampions League 2026\nRound 7
+DTEND:20270120T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270120T200000Z
+LOCATION:Estádio José Alvalade\, Rua Professor Fernando da Fonseca\, Lisboa\, Portugal
+SEQUENCE:0
+SUMMARY:⚽️ Sporting CP - Barcelona
+TRANSP:TRANSPARENT
+UID:6106278@fotmob.com
+URL:https://www.fotmob.com/match/6106278
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106418\nChampions League 2026\nRound 7
+DTEND:20270120T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270120T200000Z
+LOCATION:Lyse Arena\, Gamle Jåttåvågen 3\, Jåttåvågen\, Stavanger\, Norway
+SEQUENCE:0
+SUMMARY:⚽️ Viking - PSV Eindhoven
+TRANSP:TRANSPARENT
+UID:6106418@fotmob.com
+URL:https://www.fotmob.com/match/6106418
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106261\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Emirates Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Arsenal - Sabah FK
+TRANSP:TRANSPARENT
+UID:6106261@fotmob.com
+URL:https://www.fotmob.com/match/6106261
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106268\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Riyadh Air Metropolitano
+SEQUENCE:0
+SUMMARY:⚽️ Atlético Madrid - Fenerbahçe
+TRANSP:TRANSPARENT
+UID:6106268@fotmob.com
+URL:https://www.fotmob.com/match/6106268
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106265\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Spotify Camp Nou
+SEQUENCE:0
+SUMMARY:⚽️ Barcelona - Como
+TRANSP:TRANSPARENT
+UID:6106265@fotmob.com
+URL:https://www.fotmob.com/match/6106265
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106239\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Allianz Arena
+SEQUENCE:0
+SUMMARY:⚽️ Bayern München - Real Betis
+TRANSP:TRANSPARENT
+UID:6106239@fotmob.com
+URL:https://www.fotmob.com/match/6106239
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106273\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Signal Iduna Park
+SEQUENCE:0
+SUMMARY:⚽️ Borussia Dortmund - AEK Athens
+TRANSP:TRANSPARENT
+UID:6106273@fotmob.com
+URL:https://www.fotmob.com/match/6106273
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106296\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Jan Breydel Stadion
+SEQUENCE:0
+SUMMARY:⚽️ Club Brugge - Bodø/Glimt
+TRANSP:TRANSPARENT
+UID:6106296@fotmob.com
+URL:https://www.fotmob.com/match/6106296
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106308\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:de Kuip
+SEQUENCE:0
+SUMMARY:⚽️ Feyenoord - RB Leipzig
+TRANSP:TRANSPARENT
+UID:6106308@fotmob.com
+URL:https://www.fotmob.com/match/6106308
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106406\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Raiffeisen Arena
+SEQUENCE:0
+SUMMARY:⚽️ LASK - FC Porto
+TRANSP:TRANSPARENT
+UID:6106406@fotmob.com
+URL:https://www.fotmob.com/match/6106406
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106249\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Anfield
+SEQUENCE:0
+SUMMARY:⚽️ Liverpool - Lens
+TRANSP:TRANSPARENT
+UID:6106249@fotmob.com
+URL:https://www.fotmob.com/match/6106249
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106255\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Etihad Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Manchester City - Sporting CP
+TRANSP:TRANSPARENT
+UID:6106255@fotmob.com
+URL:https://www.fotmob.com/match/6106255
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106321\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Diego Armando Maradona
+SEQUENCE:0
+SUMMARY:⚽️ Napoli - Viking
+TRANSP:TRANSPARENT
+UID:6106321@fotmob.com
+URL:https://www.fotmob.com/match/6106321
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106236\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Parc des Princes
+SEQUENCE:0
+SUMMARY:⚽️ Paris Saint-Germain - Galatasaray
+TRANSP:TRANSPARENT
+UID:6106236@fotmob.com
+URL:https://www.fotmob.com/match/6106236
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106305\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Philips Stadion
+SEQUENCE:0
+SUMMARY:⚽️ PSV Eindhoven - VfB Stuttgart
+TRANSP:TRANSPARENT
+UID:6106305@fotmob.com
+URL:https://www.fotmob.com/match/6106305
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106276\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Stadio Olimpico\, Rome
+SEQUENCE:0
+SUMMARY:⚽️ Roma - Lille
+TRANSP:TRANSPARENT
+UID:6106276@fotmob.com
+URL:https://www.fotmob.com/match/6106276
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106334\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Stamford Bridge
+SEQUENCE:0
+SUMMARY:⚽️ Shakhtar Donetsk - Real Madrid
+TRANSP:TRANSPARENT
+UID:6106334@fotmob.com
+URL:https://www.fotmob.com/match/6106334
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106390\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Fortuna Arena
+SEQUENCE:0
+SUMMARY:⚽️ Slavia Prague - Aston Villa
+TRANSP:TRANSPARENT
+UID:6106390@fotmob.com
+URL:https://www.fotmob.com/match/6106390
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106393\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:National Football Stadium
+SEQUENCE:0
+SUMMARY:⚽️ Slovan Bratislava - Inter
+TRANSP:TRANSPARENT
+UID:6106393@fotmob.com
+URL:https://www.fotmob.com/match/6106393
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:https://www.fotmob.com/match/6106327\nChampions League 2026\nRound 8
+DTEND:20270127T220000Z
+DTSTAMP:20261126T072912Z
+DTSTART:20270127T200000Z
+LOCATION:Estadio de la Ceramica
+SEQUENCE:0
+SUMMARY:⚽️ Villarreal - Manchester United
+TRANSP:TRANSPARENT
+UID:6106327@fotmob.com
+URL:https://www.fotmob.com/match/6106327
+END:VEVENT
+END:VCALENDAR
