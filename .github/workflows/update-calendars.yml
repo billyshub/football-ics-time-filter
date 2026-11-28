@@ -2,7 +2,7 @@ name: Update filtered calendars
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours (UTC)
+    - cron: "0 20 * * 0"    # weekly: Sunday 20:00 UTC = Monday 07:00 Sydney (AEDT)
   workflow_dispatch:         # lets you run it manually from the Actions tab
   push:
     branches: [main]
